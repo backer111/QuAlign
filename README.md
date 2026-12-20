@@ -61,7 +61,6 @@ The [training schedules](protocol/schedules.json) and [baseline settings](protoc
 
 - [Main metrics](results/main/metrics.csv) use fractions. [Macro averages](results/main/macro_percent.csv) use percentages.
 - [Ablations](results/ablation/metrics.csv) compare the original v1 model and three variants before the NELL-995 role correction.
-- [Ranks](results/ranks.npz) store twice each rank to preserve half-ranks from ties.
 - [Resource measurements](results/resources) separate isolated timings from concurrent training logs. Isolated scoring times exclude graph extraction.
 
 ## Sources
