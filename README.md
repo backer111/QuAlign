@@ -2,7 +2,6 @@
 
 QuAlign ranks candidate links in a knowledge graph using a two-hop subgraph and eight features computed from the support graph. The features describe how often a node takes part in the query relation, how active it is, and how closely its incoming and outgoing relations match those of the two endpoints.
 
-This repository includes the data splits, candidate pools, training code and archived results for QuAlign and 11 baselines. The experiment logs use `QRA` or `GraIL-QRA` for QuAlign. Both `--model QuAlign` and `--model QRA` use the same checkpoints.
 
 ## Check the results without a GPU
 
