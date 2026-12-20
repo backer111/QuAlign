@@ -55,7 +55,6 @@ For each test triple, the models predict the head and tail separately. Each quer
 
 QuAlign uses a fitted residual head on inductive WN18RR and the [role correction](arta/role_support.py) on inductive NELL-995. The remaining settings use the backbone score. The role coefficient of 18 was selected on NELL-995 v4 validation and held fixed across versions. Earlier benchmark results had already been reviewed when this extension was developed.
 
-The [training schedules](protocol/schedules.json) and [baseline settings](protocol/baseline_configs.json) record model-specific budgets.  Reruns can vary with hardware and software, especially for close scores. For example, replaying a LogCo checkpoint on inductive NELL-995 v1 changed MRR by about 0.88 percentage points while Hits@10 stayed the same. The archive retains the original runs.
 
 ## Result files
 
