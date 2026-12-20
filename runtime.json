@@ -1,0 +1,15 @@
+{
+  "python": "3.8.20 (default, Oct  3 2024, 15:24:27) \n[GCC 11.2.0]",
+  "packages": {
+    "torch": "2.0.1+cu117",
+    "dgl": "0.4.3",
+    "numpy": "1.21.0",
+    "scipy": "1.10.1",
+    "networkx": "2.4",
+    "lmdb": "0.98",
+    "tqdm": "4.43.0",
+    "scikit-learn": "0.22.1"
+  },
+  "torch_cuda": "11.7",
+  "verified_execution_environment": "Linux Featurize Python3.8 with the recorded packages"
+}

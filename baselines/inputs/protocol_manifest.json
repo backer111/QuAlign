@@ -1,0 +1,11 @@
+{
+  "seed": 2026,
+  "per_query": 50,
+  "round_decimals": 8,
+  "ties": "mean rank",
+  "directions": [
+    "head",
+    "tail"
+  ],
+  "support": "train.txt"
+}

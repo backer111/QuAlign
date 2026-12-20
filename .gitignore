@@ -1,0 +1,39 @@
+# Local research and editorial material
+/论文/
+/.codex/
+*.tex
+*.bib
+*.pdf
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.synctex.gz
+
+# Environments, secrets and editor state
+.env
+.env.*
+*.pem
+*.key
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Training outputs and generated data
+runs/
+outputs/
+roughsets/output/
+*.pt
+*.pth
+*.lmdb
+*.h5
+baselines/inputs/*cache*/
+baselines/inputs/report_features/
